@@ -1,0 +1,7 @@
+{
+    "apex_host": "192.168.1.113",
+    "apex_port": 9001,
+    "auth_key": "ApexSealX-2025-SharedKey",
+    "fim_paths": [],
+    "fim_interval_hours": 1
+}
